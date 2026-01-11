@@ -64,5 +64,5 @@ A simple Django-based web application that allows users to securely sign up, log
 
 ---
 
-## 📂 Project Structure (Simplified)
+
 
